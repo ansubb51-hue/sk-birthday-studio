@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07121f">
+<title>SK Birthday Studio</title>
+<style>
+:root{--bg:#07121f;--panel:#101f31;--panel2:#14283c;--cyan:#00c3ff;--gold:#f5a623;--text:#f4f8fc;--muted:#9eb1c5;--pink:#ff6fae;--radius:24px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 15% 0%,#123b53 0,transparent 38%),radial-gradient(ellipse at 95% 20%,#39254a 0,transparent 34%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+button,input,textarea,select{font:inherit}button{cursor:pointer}.wrap{width:min(1100px,92vw);margin:auto;position:relative;z-index:1}.top{display:flex;justify-content:space-between;align-items:center;padding:24px 0}.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.3px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--cyan),#1160a0);display:grid;place-items:center;color:#061421;font-weight:1000;box-shadow:0 8px 30px #00c3ff45}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2px;font-weight:700}.pill{border:1px solid #ffffff22;color:#c8d9e8;border-radius:999px;padding:8px 13px;font-size:12px;background:#ffffff08}
+.hero{text-align:center;padding:42px 0 30px}.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:3px;font-weight:900}.hero h1{font-size:clamp(36px,7vw,70px);line-height:1.02;margin:14px 0;background:linear-gradient(90deg,#fff 10%,#9ceaff 48%,#ffd98a 90%);background-clip:text;color:transparent;letter-spacing:-2px}.hero p{color:var(--muted);max-width:590px;margin:0 auto;line-height:1.7}.studio{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;margin:22px 0 60px}.card{background:linear-gradient(155deg,#14283cF2,#0d1a2af2);border:1px solid #ffffff16;border-radius:var(--radius);padding:24px;box-shadow:0 20px 70px #0005;backdrop-filter:blur(14px)}.card h2{margin:0 0 5px;font-size:20px}.sub{color:var(--muted);font-size:13px;margin:0 0 22px}.field{margin:15px 0}.field label{display:block;color:#d7e4ef;font-size:12px;font-weight:800;margin-bottom:8px}.field input,.field textarea,.field select{width:100%;background:#071421;border:1px solid #ffffff20;border-radius:13px;padding:13px 14px;color:white;outline:none;transition:.2s}.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #00c3ff18}.field textarea{min-height:92px;resize:vertical}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.themes{display:flex;flex-wrap:wrap;gap:9px}.theme{border:1px solid #ffffff20;border-radius:999px;background:#ffffff08;color:#dce8f2;padding:9px 13px;font-size:12px}.theme.active{border-color:var(--cyan);background:#00c3ff19;color:#fff;box-shadow:0 0 0 2px #00c3ff18}.btn{border:0;border-radius:14px;padding:14px 18px;font-weight:900;color:#061421;background:linear-gradient(100deg,var(--cyan),#8ce8ff);box-shadow:0 10px 28px #00c3ff25;transition:transform .2s,filter .2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.gold{background:linear-gradient(100deg,#f5a623,#ffe19a)}.btn.ghost{background:#ffffff0c;border:1px solid #ffffff20;color:#eaf4fc;box-shadow:none}.btnrow{display:flex;gap:10px;flex-wrap:wrap}.btnrow .btn{flex:1}.preview{position:sticky;top:18px;align-self:start;overflow:hidden;min-height:600px;background:radial-gradient(circle at 50% 25%,#164e69,#0a1b2b 60%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.preview:before,.wish:before{content:"";position:absolute;inset:-30%;background:conic-gradient(from 0deg,transparent,#00c3ff18,transparent,#f5a62318,transparent);animation:spin 18s linear infinite}.preview>*{position:relative}.preview .mini{font-size:11px;letter-spacing:3px;color:#8de6ff;font-weight:900}.preview h2{font-size:clamp(32px,4vw,48px);margin:15px 0 8px}.preview .name{background:linear-gradient(90deg,#fff,#ffda8c);background-clip:text;color:transparent}.cake{font-size:100px;filter:drop-shadow(0 12px 18px #0008);animation:bob 3s ease-in-out infinite;cursor:pointer}.preview .wishline{color:#c4d6e5;max-width:340px;line-height:1.7}.preview .previewhint{font-size:11px;color:#7892a9;margin-top:24px}.result{display:none;margin-top:16px;padding:14px;border-radius:14px;background:#061421;border:1px solid #00c3ff55;overflow-wrap:anywhere}.result a{color:#8de6ff}.result small{display:block;color:var(--muted);margin-bottom:7px}.result .copy{margin-top:10px}.foot{text-align:center;color:#688198;font-size:11px;padding:0 0 28px}.hidden{display:none!important}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-13px) rotate(2deg)}}@keyframes float{0%{transform:translateY(110vh) rotate(0)}100%{transform:translateY(-20vh) rotate(360deg)}}@keyframes pop{0%{transform:scale(.5);opacity:0}70%{transform:scale(1.08)}100%{transform:scale(1);opacity:1}}@keyframes flicker{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.82);opacity:.7}}
+.balloon{position:fixed;bottom:-100px;width:38px;height:49px;border-radius:50% 50% 46% 46%;z-index:0;opacity:.32;animation:float linear infinite}.balloon:after{content:"";position:absolute;bottom:-14px;left:18px;width:1px;height:17px;background:#ffffff66}
+.wishmode{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}.wish{position:relative;overflow:hidden;width:min(760px,100%);min-height:620px;border:1px solid #ffffff20;border-radius:32px;background:radial-gradient(circle at 50% 25%,#164e69,#0a1b2b 65%);box-shadow:0 30px 100px #0009;text-align:center;padding:55px 25px;display:flex;flex-direction:column;align-items:center;justify-content:center}.wish>*{position:relative}.wish .tag{font-size:11px;letter-spacing:4px;color:#91eaff;font-weight:900}.wish h1{font-size:clamp(40px,8vw,76px);line-height:1.02;margin:18px 0 8px;animation:pop .8s both}.wish .to{font-size:clamp(30px,6vw,54px);font-weight:1000;background:linear-gradient(90deg,#fff,#ffd98a);background-clip:text;color:transparent}.wish .message{max-width:550px;color:#d1e1ed;line-height:1.85;font-size:16px;white-space:pre-wrap;margin:18px auto}.wish .photo{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid #ffffff55;box-shadow:0 12px 40px #0007;margin:10px}.actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:20px}.cakebig{font-size:118px;animation:bob 3s ease-in-out infinite;margin:8px}.candle{display:inline-block;animation:flicker .8s infinite}.error{color:#ffd98a;text-align:center;padding:30px}.confetti{position:fixed;top:-20px;width:8px;height:13px;z-index:10;pointer-events:none;animation:fall 4s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(900deg);opacity:.8}}
+@media(max-width:780px){.studio{grid-template-columns:1fr}.preview{position:relative;top:auto;min-height:430px;order:-1}.card{padding:19px}.hero{padding:26px 0 12px}.top{padding:16px 0}.wish{min-height:calc(100vh - 48px);padding:38px 18px}.two{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div id="app">
+<div class="wrap">
+<header class="top"><div class="brand"><div class="logo">SK</div><div>SK BIRTHDAY STUDIO<small>CREATE A MOMENT TO REMEMBER</small></div></div><span class="pill">✦ FREE • PERSONALIZED</span></header>
+<section class="hero"><div class="eyebrow">YOUR CREATIVE BIRTHDAY WORKSHOP</div><h1>Make Their Day<br>Unforgettable.</h1><p>Create a personal animated birthday surprise in seconds. Choose a name, write your wish, pick a theme and share one special link.</p></section>
+<main class="studio">
+<section class="card">
+<h2>✦ Create a birthday surprise</h2><p class="sub">Every person gets their own unique shareable link.</p>
+<div class="field"><label for="person">BIRTHDAY PERSON'S NAME *</label><input id="person" maxlength="45" placeholder="e.g. Rahul" autocomplete="off"></div>
+<div class="field"><label for="message">YOUR PERSONAL WISH</label><textarea id="message" maxlength="700" placeholder="Write something special...">Wishing you a day filled with happiness, laughter and beautiful memories. May this year bring you everything you're hoping for. Keep shining!</textarea></div>
+<div class="two">
+<div class="field"><label for="from">FROM (OPTIONAL)</label><input id="from" maxlength="45" placeholder="Your name"></div>
+<div class="field"><label for="photo">PHOTO URL (OPTIONAL)</label><input id="photo" type="url" placeholder="https://..."></div>
+</div>
+<div class="field"><label>CHOOSE A BIRTHDAY THEME</label><div class="themes" id="themes">
+<button class="theme active" data-theme="royal">👑 Royal Gold</button><button class="theme" data-theme="neon">💠 Neon Party</button><button class="theme" data-theme="cute">🌸 Cute Pastel</button><button class="theme" data-theme="love">💖 Warm Hearts</button><button class="theme" data-theme="space">🚀 Cosmic</button>
+</div></div>
+<div class="field"><label for="opening">SURPRISE OPENING</label><select id="opening"><option value="cake">🎂 Cake & candles</option><option value="balloons">🎈 Balloon celebration</option><option value="gift">🎁 Gift reveal</option></select></div>
+<div class="btnrow"><button class="btn" id="generate">✦ Generate Birthday Link</button><button class="btn ghost" id="reset" type="button">Reset</button></div>
+<div class="result" id="result"><small>YOUR PERSONAL BIRTHDAY LINK</small><a id="sharelink" target="_blank" rel="noopener"></a><div class="btnrow copy"><button class="btn gold" id="copy">Copy Link</button><button class="btn ghost" id="open">Open Surprise ↗</button></div></div>
+</section>
+<section class="card preview" id="preview"><div class="mini">A LITTLE PREVIEW</div><div class="cake" id="previewcake">🎂</div><h2>Happy Birthday,<br><span class="name" id="previewname">Someone Special</span></h2><p class="wishline" id="previewmessage">A beautiful surprise, made just for them. Add a name and your personal message to begin.</p><div class="previewhint">MADE WITH ✦ BY SK BIRTHDAY STUDIO</div></section>
+</main>
+<footer class="foot">© SK BIRTHDAY STUDIO · A little joy, made personal.</footer>
+</div></div>
+<script>
+(()=>{
+const $=id=>document.getElementById(id);
+const themes={
+ royal:{bg:'radial-gradient(circle at 50% 25%,#5b421b,#171525 65%)',accent:'#f5c15d',tag:'A ROYAL CELEBRATION'},
+ neon:{bg:'radial-gradient(circle at 50% 25%,#123f70,#100d2a 65%)',accent:'#00c3ff',tag:'LET THE PARTY GLOW'},
+ cute:{bg:'radial-gradient(circle at 50% 25%,#754b73,#251b3c 65%)',accent:'#ffb5d5',tag:'A DAY FULL OF MAGIC'},
+ love:{bg:'radial-gradient(circle at 50% 25%,#78394c,#291526 65%)',accent:'#ff82aa',tag:'SENDING YOU BIG HUGS'},
+ space:{bg:'radial-gradient(circle at 50% 25%,#263d78,#090d25 65%)',accent:'#9daeff',tag:'ANOTHER TRIP AROUND THE SUN'}
+};
+let theme='royal';
+document.querySelectorAll('.theme').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.theme').forEach(x=>x.classList.remove('active'));b.classList.add('active');theme=b.dataset.theme;updatePreview()}));
+function updatePreview(){
+ const n=$('person').value.trim()||'Someone Special';$('previewname').textContent=n;$('previewmessage').textContent=$('message').value.trim()||'A beautiful surprise, made just for them.';$('preview').style.background=themes[theme].bg;
+ $('preview').style.setProperty('--cyan',themes[theme].accent);
+ const op=$('opening').value;$('previewcake').textContent=op==='gift'?'🎁':op==='balloons'?'🎈':'🎂';
+}
+['person','message','opening'].forEach(id=>$(id).addEventListener('input',updatePreview));$('opening').addEventListener('change',updatePreview);
+function encode(obj){const bytes=new TextEncoder().encode(JSON.stringify(obj));let bin='';bytes.forEach(b=>bin+=String.fromCharCode(b));return btoa(bin).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
+function decode(s){s=s.replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';const bin=atob(s);const bytes=Uint8Array.from(bin,c=>c.charCodeAt(0));return JSON.parse(new TextDecoder().decode(bytes))}
+$('generate').addEventListener('click',()=>{
+ const name=$('person').value.trim();if(!name){$('person').focus();$('person').style.borderColor='#ff6f8e';return}
+ const data={v:1,n:name,m:$('message').value.trim(),f:$('from').value.trim(),p:$('photo').value.trim(),t:theme,o:$('opening').value};
+ const url=new URL(location.href);url.search='';url.hash='';url.searchParams.set('wish',encode(data));
+ $('sharelink').href=url.href;$('sharelink').textContent=url.href;$('result').style.display='block';$('result').scrollIntoView({behavior:'smooth',block:'nearest'});
+});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('sharelink').href);$('copy').textContent='✓ Copied!';setTimeout(()=>$('copy').textContent='Copy Link',1800)}catch(e){const r=document.createRange();r.selectNode($('sharelink'));getSelection().removeAllRanges();getSelection().addRange(r);$('copy').textContent='Select and copy'}})
+$('open').addEventListener('click',()=>window.open($('sharelink').href,'_blank','noopener'));
+$('reset').addEventListener('click',()=>{['person','from','photo'].forEach(id=>$(id).value='');$('message').value='Wishing you a day filled with happiness, laughter and beautiful memories. May this year bring you everything you are hoping for. Keep shining!';$('opening').value='cake';theme='royal';document.querySelectorAll('.theme').forEach(x=>x.classList.toggle('active',x.dataset.theme==='royal'));$('result').style.display='none';updatePreview()});
+function confetti(count=100){for(let i=0;i<count;i++){const e=document.createElement('i');e.className='confetti';e.style.left=Math.random()*100+'vw';e.style.background=['#00c3ff','#f5a623','#ff6fae','#a8e6cf','#fff'][i%5];e.style.animationDelay=Math.random()*1.3+'s';e.style.animationDuration=(3+Math.random()*2)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),6000)}}
+function floaters(){for(let i=0;i<12;i++){const b=document.createElement('div');b.className='balloon';b.style.left=Math.random()*100+'vw';b.style.background=['#00c3ff','#f5a623','#ff6fae','#a58bff'][i%4];b.style.animationDuration=(13+Math.random()*15)+'s';b.style.animationDelay=(-Math.random()*25)+'s';document.body.appendChild(b)}}
+function sound(){try{const C=window.AudioContext||window.webkitAudioContext;if(!C)return;const ctx=new C();const notes=[523.25,659.25,783.99,1046.5,783.99,880,1046.5];notes.forEach((f,i)=>{const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(.0001,ctx.currentTime+i*.19);g.gain.exponentialRampToValueAtTime(.07,ctx.currentTime+i*.19+.03);g.gain.exponentialRampToValueAtTime(.0001,ctx.currentTime+i*.19+.17);o.connect(g);g.connect(ctx.destination);o.start(ctx.currentTime+i*.19);o.stop(ctx.currentTime+i*.19+.18)});setTimeout(()=>ctx.close(),2200)}catch(e){}}
+function renderWish(d){
+ document.title='Happy Birthday '+d.n+' | SK Birthday Studio';
+ document.body.innerHTML=`<div class="wishmode"><main class="wish" id="wish"><div class="tag">${(themes[d.t]||themes.royal).tag}</div><div class="cakebig" id="bigcake">${d.o==='gift'?'🎁':d.o==='balloons'?'🎈':'🎂'}</div><h1>Happy Birthday</h1><div class="to"></div>${d.p?'<img class="photo" id="personphoto" alt="Birthday photo">':''}<p class="message"></p><div class="tag" id="fromline"></div><div class="actions"><button class="btn gold" id="celebrate">🎉 Celebrate!</button><button class="btn ghost" id="soundbtn">♪ Play birthday tune</button></div><p class="foot" style="margin-top:28px">MADE WITH ✦ BY SK BIRTHDAY STUDIO</p></main></div>`;
+ const w=document.querySelector('.wish');w.style.background=(themes[d.t]||themes.royal).bg;document.querySelector('.to').textContent=d.n;document.querySelector('.message').textContent=d.m||'Wishing you a wonderful birthday filled with joy and beautiful memories!';document.querySelector('#fromline').textContent=d.f?'WITH BEST WISHES FROM '+d.f:'SENDING YOU CELEBRATION & JOY';
+ if(d.p){const img=document.getElementById('personphoto');img.src=d.p;img.onerror=()=>img.remove()}
+ floaters();setTimeout(()=>confetti(130),250);document.getElementById('celebrate').onclick=()=>{confetti(160);sound()};document.getElementById('soundbtn').onclick=()=>sound();document.getElementById('bigcake').onclick=()=>confetti(70);
+}
+const params=new URLSearchParams(location.search),wish=params.get('wish');
+if(wish){try{const d=decode(wish);if(!d.n||d.v!==1)throw Error('Invalid');renderWish(d)}catch(e){document.getElementById('app').innerHTML='<div class="error"><h2>Birthday link not valid</h2><p>Please ask the sender to create a new link.</p></div>'}}
+else floaters();
+updatePreview();
+})();
+</script>
+</body></html>
